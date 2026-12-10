@@ -6,7 +6,7 @@ on:
     branches:
       - main
       - develop
-      - test
+      - "**rc[0-9]**"
     paths-ignore:
       - "**/README*"
       - ".github/workflows/check_types.yml"
