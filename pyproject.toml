@@ -5,7 +5,7 @@ description = "Archive a YouTube channel with the YouTube Data API v3 and yt-dlp
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "curl-cffi>=0.10,<0.17", # yt-dlp doesnt support 0.15 yet
+    "curl-cffi>=0.10,<0.18", # yt-dlp doesnt support 0.15 yet
     "deno>=2.7.12",
     "pathvalidate>=3.3.1",
     "pydantic>=2.13.3,<3.0.0",
@@ -24,7 +24,7 @@ test = ["pytest>=8.0", "coverage>=7.6"]
 vod-archive = "vod_archive.__main__:main"
 
 [build-system]
-requires = ["uv_build>=0.12.3,<0.13.0"]
+requires = ["uv_build>=0.12.3,<0.15.0"]
 build-backend = "uv_build"
 
 [tool.ruff]
